@@ -1,0 +1,149 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#0f172a;
+  color:white;
+  line-height:1.6;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 10%;
+  background:#111827;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+nav h1{
+  color:#38bdf8;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:20px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#38bdf8;
+}
+
+.hero{
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:60px 10%;
+}
+
+.hero-text{
+  max-width:700px;
+}
+
+.hero h2{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:18px;
+  color:#cbd5e1;
+  margin-bottom:30px;
+}
+
+.buttons{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  background:#38bdf8;
+  color:black;
+  padding:14px 25px;
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:600;
+}
+
+.btn-outline{
+  border:2px solid #38bdf8;
+  color:#38bdf8;
+  padding:12px 24px;
+  text-decoration:none;
+  border-radius:10px;
+}
+
+.btn-outline:hover{
+  background:#38bdf8;
+  color:black;
+}
+
+section{
+  padding:80px 10%;
+}
+
+section h2{
+  font-size:40px;
+  margin-bottom:30px;
+  color:#38bdf8;
+}
+
+.card{
+  background:#1e293b;
+  padding:25px;
+  border-radius:15px;
+  margin-bottom:20px;
+}
+
+.skills-container{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.skills-container span{
+  background:#1e293b;
+  padding:12px 18px;
+  border-radius:10px;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  background:#111827;
+  color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+  nav{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .hero h2{
+    font-size:40px;
+  }
+
+}
